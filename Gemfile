@@ -36,7 +36,7 @@ gem "image_processing", "~> 1.2"
 # gem "rack-cors"
 
 gem "rails_event_store", "~> 3.2.0"
-gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
+gem "clerk-sdk-ruby", "~> 9.1", require: "clerk"
 
 group :development, :test do
   gem "rspec-rails", "~> 8.0"
