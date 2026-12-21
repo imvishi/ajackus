@@ -13,6 +13,9 @@ module Voting
 
   # subscriber => facts it handles
   def self.subscriptions
-    { Projections::EventVotesProjection.new => FACTS }
+    {
+      Projections::EventVotesProjection.new => FACTS,
+      RecommendEventsJob => [ Events::EventUpvoted ]
+    }
   end
 end
