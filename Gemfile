@@ -35,7 +35,7 @@ gem "thruster", require: false
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
 # gem "rack-cors"
 
-gem "rails_event_store", "~> 3.2.0"
+gem "rails_event_store", "~> 3.3.0"
 gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
 
 group :development, :test do
