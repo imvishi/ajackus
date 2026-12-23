@@ -15,6 +15,7 @@ Rails.application.routes.draw do
   resources :events, only: %i[index show] do
     post :sync, on: :collection
     resource :vote, only: %i[create destroy]
+    resources :recommendations, only: :index
   end
 
   # Defines the root path route ("/")
